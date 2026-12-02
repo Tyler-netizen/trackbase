@@ -1,0 +1,57 @@
+{
+  "version": "1.1.0",
+  "released": "2026-12-02",
+  "releases": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-02",
+      "title": "Invoices, sharing, details view, hide amounts and update notices",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Invoice one job or several: pick a client, then invoice all of their jobs, some of them, or just one. Several jobs go on one combined invoice with its own number."
+        },
+        {
+          "type": "new",
+          "text": "Share: a Share button next to Download PDF on invoices and reports lets you send the PDF, share on WhatsApp or email, or copy a summary."
+        },
+        {
+          "type": "new",
+          "text": "Download all your reports together as one PDF, and share it the same way."
+        },
+        {
+          "type": "new",
+          "text": "Install Trackbase on your phone or computer and open it even without internet."
+        },
+        {
+          "type": "new",
+          "text": "Click a client, job, payment or expense to see its details. A client shows their jobs, and a job shows its details and payments. Click the details box to edit."
+        },
+        {
+          "type": "new",
+          "text": "Hide amounts: tap the eye button at the top of any screen, or inside a details window, to hide or show every amount on screen. Your choice is remembered. Invoices, PDFs and downloads always show the real amounts."
+        },
+        {
+          "type": "new",
+          "text": "Update notices: Trackbase now tells you when a new version is available and shows what has changed. You can also check from Settings, under App updates."
+        },
+        {
+          "type": "improved",
+          "text": "The three-dot menu on each client, job, payment and expense row now has Edit as well as Delete."
+        },
+        {
+          "type": "improved",
+          "text": "The notifications buttons no longer say \"phone\", since Trackbase is used on different devices."
+        },
+        {
+          "type": "fixed",
+          "text": "On the Today screen, the menu now highlights Today and the heading reads Today, instead of showing another page's name."
+        },
+        {
+          "type": "fixed",
+          "text": "The time picker icon was almost invisible in dark mode. It is now clearly visible."
+        }
+      ]
+    }
+  ]
+}

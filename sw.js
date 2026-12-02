@@ -4,8 +4,10 @@
    - For the app page itself it asks the network first (so you always get your newest version
      when online) and falls back to the saved copy when offline or the network is slow.
    - Icons and the manifest are served from the saved copy for speed.
+   - version.json (the release notes the app checks for updates) is never saved: it always goes
+     straight to the network, so users hear about a new version as soon as you publish it.
    To force everyone onto a fresh cache after you change files, bump the number in CACHE. */
-const CACHE = 'trackbase-v2';
+const CACHE = 'trackbase-v3';
 const FILES = [
   './',
   './index.html',
@@ -41,6 +43,9 @@ self.addEventListener('fetch', event => {
   const req = event.request;
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== self.location.origin) return; /* leave everything else alone */
+
+  /* Release notes: never serve or save a copy, let the browser go to the network. */
+  if (url.pathname.endsWith('/version.json')) return;
 
   /* The app page: network first, saved copy as fallback. */
   if (req.mode === 'navigate') {
