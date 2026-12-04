@@ -1,7 +1,49 @@
 {
-  "version": "1.1.0",
-  "released": "2026-12-02",
+  "version": "1.2.1",
+  "released": "2026-12-03",
   "releases": [
+    {
+      "version": "1.2.1",
+      "date": "2026-12-03",
+      "title": "Backup button fix and Quick add fix",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Download backup on the Today screen now really downloads your backup. Before, it only marked the backup as done without saving a file."
+        },
+        {
+          "type": "fixed",
+          "text": "Quick add no longer opens an add form straight away when the page has been scrolled down. It shows the list first."
+        },
+        {
+          "type": "improved",
+          "text": "Update status is now a collapsed section on a job: tap it to open and see the current status and the options."
+        }
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-02",
+      "title": "Start here summary, Quick add and Update status",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Start here: the notifications bell now opens with a short summary of where to begin: overdue jobs, jobs due soon, money still to collect, jobs without a deadline and a backup reminder. It opens by itself the first time you open Trackbase each day."
+        },
+        {
+          "type": "new",
+          "text": "Quick add: the Add button is now a Quick add menu. Choose Client, Job, Payment or Expense from anywhere. On phones it shows as a + button."
+        },
+        {
+          "type": "new",
+          "text": "Update status: change a job's status with one tap from its details window, with an Undo option. The three-dot menu on each job also has Update status."
+        },
+        {
+          "type": "improved",
+          "text": "The reminder bell is now called Notifications, and tapping a line in the summary opens that job's details."
+        }
+      ]
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-02",
