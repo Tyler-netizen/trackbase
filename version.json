@@ -1,7 +1,181 @@
 {
-  "version": "1.2.1",
-  "released": "2026-12-03",
+  "version": "1.7.0",
+  "released": "2026-12-06",
   "releases": [
+    {
+      "version": "1.7.0",
+      "date": "2026-12-06",
+      "title": "Your own colour for buttons and themes",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Colour: choose your own colour under Settings, Colour (a colour picker, a colour code box and quick swatches). It is used for buttons, links, highlights and the lines in backgrounds."
+        },
+        {
+          "type": "improved",
+          "text": "Your colour stays when you change themes or backgrounds, instead of each one switching to its own colour. Press Use theme colours to go back."
+        },
+        {
+          "type": "improved",
+          "text": "If your colour is too light or too dark for the current mode, it is nudged slightly so text stays readable."
+        }
+      ]
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-12-06",
+      "title": "Import themes from images, light and dark theme lists, card backgrounds",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Import a theme from a picture (PNG, JPG, WebP, GIF or SVG). The picture becomes the page background and the button colour is taken from it."
+        },
+        {
+          "type": "new",
+          "text": "You can also import a theme .json file or a .txt/.css file that lists colours. After choosing a file you decide whether the theme is for light mode, dark mode or both."
+        },
+        {
+          "type": "new",
+          "text": "Card background: under Card style, change only the fill of your cards and panels. Choose Tinted, Gradient, Frosted glass, Crisp, See-through or your own colour and strength."
+        },
+        {
+          "type": "improved",
+          "text": "Themes now follow the mode you are in: light mode shows only light themes and dark mode shows only dark themes. Press Light or Dark in the menu to see the other set."
+        },
+        {
+          "type": "improved",
+          "text": "Background style and Invoice and PDF style in Settings can now be opened and closed, like Themes, Card style and Invoice footer."
+        }
+      ]
+    },
+    {
+      "version": "1.5.1",
+      "date": "2026-12-06",
+      "title": "Simpler, smaller app file",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "The app file is about 20% smaller and starts without decoding its code first. Nothing looks different and your data is untouched."
+        }
+      ]
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-12-06",
+      "title": "Themes, lively backgrounds, animations switch and collapsible settings",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Themes: 16 ready-made themes, 8 for light mode and 8 for dark mode. A theme sets the background, card style and the colour of buttons and highlights together. Find them under Settings, Themes."
+        },
+        {
+          "type": "new",
+          "text": "Auto-switch: when you change between light and dark mode, Trackbase switches to the theme you last used for that mode. Picking a theme from the other mode switches the mode for you."
+        },
+        {
+          "type": "new",
+          "text": "Your own themes: import a theme from a small .json file (a template is provided to download), and remove it any time. Imported themes are checked before they are kept."
+        },
+        {
+          "type": "new",
+          "text": "Changing the background now also changes the colour of buttons and highlights to match."
+        },
+        {
+          "type": "new",
+          "text": "Animations switch: turn all movement off in Settings. Backgrounds then show as still pictures and button effects stop."
+        },
+        {
+          "type": "new",
+          "text": "Seven new lively backgrounds that move: Drifting orbs, Sunrise, Plasma, Racing stripes, Radar sweep, Starfield and Scan lines. Aurora is livelier too."
+        },
+        {
+          "type": "new",
+          "text": "Two new card styles: Tinted and Neon glow."
+        },
+        {
+          "type": "improved",
+          "text": "Backgrounds and card styles are now clearly visible in light mode, and the card styles look much more different from each other."
+        },
+        {
+          "type": "improved",
+          "text": "Themes, Card style and Invoice footer in Settings can be opened and closed. Trackbase remembers which ones you left open."
+        },
+        {
+          "type": "improved",
+          "text": "Backgrounds are grouped as Calm, Bold and technical, and Lively."
+        },
+        {
+          "type": "fixed",
+          "text": "The Dots, Grid and Waves backgrounds were removed. If you used one, your page now uses Plain."
+        }
+      ]
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-12-05",
+      "title": "More backgrounds, card styles and invoice styling",
+      "changes": [
+        {
+          "type": "new",
+          "text": "More backgrounds: nine bold and technical looks (Carbon fibre, Blueprint, Brushed steel, Concrete, Topographic, Hex grid, Circuit, Midnight and a cool Aurora), alongside the classic and soft ones. They are grouped under Settings, Background style."
+        },
+        {
+          "type": "new",
+          "text": "Card styles: choose how cards and panels look under Settings, Card style: Classic, Raised, Glass, Sharp edge, Bold outline or Accent edge."
+        },
+        {
+          "type": "new",
+          "text": "Invoice and PDF style: pick a colour theme (Navy, Charcoal, Forest, Steel blue, Burgundy, Black and gold) and a page background (White, Soft grey, Cream, Sky tint or Fine grid) for your invoices and report PDFs."
+        },
+        {
+          "type": "new",
+          "text": "Edit your invoice footer: change the thank-you message, add a short note such as payment terms, show or hide your phone and email, and choose a light line or a dark band."
+        },
+        {
+          "type": "improved",
+          "text": "The invoice preview in Settings now shows your colours, background and footer as you choose them."
+        },
+        {
+          "type": "improved",
+          "text": "The Colour mesh background was replaced by the cooler Aurora."
+        }
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-12-03",
+      "title": "Quick filters, See all, backgrounds and quick actions",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Quick filters on Jobs: tap All, Active, Overdue, Due soon, To collect, No deadline or Finished to see just those jobs. Each shows how many there are."
+        },
+        {
+          "type": "new",
+          "text": "See all: lines in the notifications summary now have a See all button that opens the full list of those jobs."
+        },
+        {
+          "type": "new",
+          "text": "The numbers on the Today screen (Overdue, Active jobs, Awaiting payment, Outstanding, Completed) can be tapped to open the matching jobs."
+        },
+        {
+          "type": "new",
+          "text": "Background styles: choose from eight looks for the page behind your records under Settings, Background style. Dark mode works with all of them."
+        },
+        {
+          "type": "new",
+          "text": "Quick actions in the details windows: call, WhatsApp or email a client, add a job for a client, or add a payment for a job with the job and balance already filled in."
+        },
+        {
+          "type": "new",
+          "text": "A small celebration when you mark a job Completed (switched off if your device is set to reduce motion)."
+        },
+        {
+          "type": "improved",
+          "text": "Smoother button presses, hover effects and window animations."
+        }
+      ]
+    },
     {
       "version": "1.2.1",
       "date": "2026-12-03",
