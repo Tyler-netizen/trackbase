@@ -1,7 +1,76 @@
 {
-  "version": "1.7.0",
+  "version": "1.9.0",
   "released": "2026-12-06",
   "releases": [
+    {
+      "version": "1.9.0",
+      "date": "2026-12-06",
+      "title": "Clock and greeting, expense schedules and expense payment status",
+      "changes": [
+        {
+          "type": "new",
+          "text": "The top bar now shows a greeting (Good morning, Good afternoon or Good evening) and the time with seconds. Add your name under Settings, Your name, and the greeting uses it."
+        },
+        {
+          "type": "new",
+          "text": "Expense schedule: when you add or edit an expense you can say how long it lasts (days, weeks, months or years), for example rent for 3 months or a data bundle for a week. It starts on the expense date and shows when it ends."
+        },
+        {
+          "type": "new",
+          "text": "Reminders for expense schedules: an expense that is about to end, or has ended in the last 14 days, appears in the notifications bell, in Start here, and as a device notification if you turned those on."
+        },
+        {
+          "type": "new",
+          "text": "Expense payment status: mark an expense Fully paid, Partly paid or Unpaid. For Partly paid, enter the amount paid and the balance is worked out for you."
+        },
+        {
+          "type": "improved",
+          "text": "The expense list and details show the payment status, the amount paid, the balance and the schedule. The expense PDF report and CSV include paid, balance and end date. Totals still count the full amount of each expense."
+        },
+        {
+          "type": "improved",
+          "text": "Expenses recorded before this update count as Fully paid and have no schedule."
+        }
+      ]
+    },
+    {
+      "version": "1.8.1",
+      "date": "2026-12-06",
+      "title": "Your colour stays the same across themes, and Card background remembers your colour",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Your colour is one colour for every theme again. Lowering Strength now only makes the same colour softer; it no longer changes the colour."
+        },
+        {
+          "type": "improved",
+          "text": "Card background, Your colour: if you pick another card background and come back, it starts with the colour and strength you set last, even after you change themes."
+        }
+      ]
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-12-06",
+      "title": "Colour strength, a colour for each theme, and card style fixes",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Strength: the Colour section now has a Strength slider instead of the colour code box. It sets how strongly your colour shows in buttons, links, highlights, the page and the cards."
+        },
+        {
+          "type": "improved",
+          "text": "Your colour now also tints the theme pictures, the page background and the cards. Cards are tinted only while Card background is on Theme default, so the Card background you choose always wins on cards."
+        },
+        {
+          "type": "fixed",
+          "text": "Card style now shows a tick and highlight on the style in use, and keeps it after you tap a style."
+        },
+        {
+          "type": "fixed",
+          "text": "Card style and Card background now also apply to the long Settings card."
+        }
+      ]
+    },
     {
       "version": "1.7.0",
       "date": "2026-12-06",
