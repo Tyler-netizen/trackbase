@@ -1,7 +1,83 @@
 {
-  "version": "1.10.1",
+  "version": "1.13.0",
   "released": "2026-12-06",
   "releases": [
+    {
+      "version": "1.13.0",
+      "date": "2026-12-09",
+      "title": "A lively opening screen",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Opening screen: when you open Trackbase, the logo pops in with the TrackBase name, then shoots off up and to the right like an arrow leaving from its tip, with a streak behind it, as the app appears. It follows light and dark mode."
+        },
+        {
+          "type": "improved",
+          "text": "The opening screen shows once each time you open Trackbase, so it does not repeat when the app reloads itself, for example when you start or exit the demo. If your device is set to reduce motion, the logo just fades in and out."
+        }
+      ]
+    },
+    {
+      "version": "1.12.1",
+      "date": "2026-12-09",
+      "title": "Tidier top bar and Settings, and tour fixes",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "On computer screens the greeting, time, date and Saved on this device now share the space in the top bar evenly instead of sitting together on the right."
+        },
+        {
+          "type": "improved",
+          "text": "In Settings, Your details and Reminders and updates can now be opened and closed like the other sections. Trackbase remembers which ones you left open."
+        },
+        {
+          "type": "fixed",
+          "text": "Tour: the highlight no longer stays on the job list after you open a job, and the tour card no longer covers the job window."
+        },
+        {
+          "type": "fixed",
+          "text": "Tour: the tour card no longer covers the Quick add menu or the payment window. On phones it shrinks to a slim bar at the top while a window is open, and on computers it moves to the bottom left."
+        }
+      ]
+    },
+    {
+      "version": "1.12.0",
+      "date": "2026-12-08",
+      "title": "Guided tour in demo mode",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Take the tour: in demo mode, press Take the tour in the bar at the bottom for a guided tour of the whole app. It opens each screen, highlights one part at a time and explains what it does: the top bar, hiding amounts, Quick add, notifications, Today, clients, jobs, payments, expenses, invoices, backup, themes, your details and reminders."
+        },
+        {
+          "type": "new",
+          "text": "Two try-it steps at the end let you open a job and add a payment yourself. The tour notices when you have done it. You can skip them."
+        },
+        {
+          "type": "improved",
+          "text": "Use Next and Back, or the arrow keys. Press End tour or Esc to leave the tour at any time. You stay in demo mode until you press Exit demo."
+        }
+      ]
+    },
+    {
+      "version": "1.11.0",
+      "date": "2026-12-08",
+      "title": "Try Trackbase with sample data",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Sample data mode: try Trackbase without typing anything. On an empty screen press Try with sample data, or go to Settings, Sample data. Choose one of four example businesses: Amina (graphic designer), Baraka (phone repair), Wanjiru (tailor and events) or Grace (cyber café and academic support)."
+        },
+        {
+          "type": "new",
+          "text": "While you are in demo mode a bar at the bottom says so, with buttons to change the example or exit. Your own records are kept safe and come back when you exit."
+        },
+        {
+          "type": "improved",
+          "text": "In demo mode device notifications and the backup reminder are switched off, so the sample jobs never bother you."
+        }
+      ]
+    },
     {
       "version": "1.10.1",
       "date": "2026-12-07",
