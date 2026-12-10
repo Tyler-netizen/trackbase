@@ -1,7 +1,30 @@
 {
-  "version": "1.13.0",
+  "version": "1.13.1",
   "released": "2026-12-06",
   "releases": [
+    {
+      "version": "1.13.1",
+      "date": "2026-12-10",
+      "title": "Tour fixes and anonymous sample data",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "Sample data now uses anonymous names such as Client A (bakery) and placeholder phone numbers and payment references, so no real person or business is named. The four examples are now called Designer, Repair shop, Tailor and Cyber café."
+        },
+        {
+          "type": "fixed",
+          "text": "Tour: the tour card now looks for a spot that does not cover the highlighted part or the buttons around it, such as the invoice and PDF buttons. On small phones it collapses to a slim bar when it would cover the highlighted part."
+        },
+        {
+          "type": "new",
+          "text": "Tour: you can drag the card by its handle, or press Hide to shrink it to a slim bar and ▴ to bring it back. A new step explains the PDF reports and downloads page."
+        },
+        {
+          "type": "fixed",
+          "text": "Tour: clicking the card while a job or payment window is open no longer closes that window, so you can keep your place in the try-it steps."
+        }
+      ]
+    },
     {
       "version": "1.13.0",
       "date": "2026-12-09",
@@ -66,7 +89,7 @@
       "changes": [
         {
           "type": "new",
-          "text": "Sample data mode: try Trackbase without typing anything. On an empty screen press Try with sample data, or go to Settings, Sample data. Choose one of four example businesses: Amina (graphic designer), Baraka (phone repair), Wanjiru (tailor and events) or Grace (cyber café and academic support)."
+          "text": "Sample data mode: try Trackbase without typing anything. On an empty screen press Try with sample data, or go to Settings, Sample data. Choose one of four example businesses: a freelance graphic designer, a phone repair shop, a tailor for events, or a cyber café with academic support."
         },
         {
           "type": "new",
