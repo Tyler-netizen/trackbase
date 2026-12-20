@@ -1,7 +1,45 @@
 {
-  "version": "1.16.0",
-  "released": "2026-12-19",
+  "version": "1.17.0",
+  "released": "2026-12-20",
   "releases": [
+    {
+      "version": "1.17.0",
+      "date": "2026-12-20",
+      "title": "Forgot password",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Forgot your password? In Settings, Sync across devices, type your email and tap Forgot your password. We email you a link, and opening it lets you set a new password."
+        },
+        {
+          "type": "improved",
+          "text": "A new password follows the same rule as when you create an account: at least 10 characters with an upper case letter, a lower case letter, a number and a symbol."
+        },
+        {
+          "type": "improved",
+          "text": "Shortened the sync privacy note."
+        }
+      ]
+    },
+    {
+      "version": "1.16.1",
+      "date": "2026-12-20",
+      "title": "Clearer sign-up and privacy wording",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "The sync privacy note now explains in plain words what is saved online, that your account is private, and that your clients' details should be handled under the data protection rules where you work."
+        },
+        {
+          "type": "improved",
+          "text": "After creating an account with email, you can resend the confirmation email, and opening the confirmation link signs you straight in."
+        },
+        {
+          "type": "improved",
+          "text": "Clearer messages when an email cannot be sent or too many attempts were made."
+        }
+      ]
+    },
     {
       "version": "1.16.0",
       "date": "2026-12-19",
