@@ -1,7 +1,87 @@
 {
-  "version": "1.13.1",
-  "released": "2026-12-06",
+  "version": "1.16.0",
+  "released": "2026-12-19",
   "releases": [
+    {
+      "version": "1.16.0",
+      "date": "2026-12-19",
+      "title": "Sign in with Google, stronger passwords",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Continue with Google: under Settings, Sync across devices, you can now sign in with your Google account instead of an email and password."
+        },
+        {
+          "type": "improved",
+          "text": "New passwords must have at least 10 characters, with an upper case letter, a lower case letter, a number and a symbol. Existing accounts can still sign in as before."
+        },
+        {
+          "type": "improved",
+          "text": "If your cloud account already has data, Trackbase now tells you to open Settings and choose how to combine it."
+        }
+      ]
+    },
+    {
+      "version": "1.15.1",
+      "date": "2026-12-19",
+      "title": "Security and reliability update",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "Stronger protection: Trackbase now blocks any code or request it does not recognise, and checks everything that comes from the cloud, from a backup file or from another open window before using it."
+        },
+        {
+          "type": "improved",
+          "text": "Syncing a device that already holds the same records as your cloud account no longer creates duplicates: matching records are joined."
+        },
+        {
+          "type": "improved",
+          "text": "If Trackbase is open in two windows on one device, they no longer overwrite each other's changes, and only one of them syncs at a time."
+        },
+        {
+          "type": "improved",
+          "text": "If your device runs out of storage space, Trackbase now tells you straight away instead of failing quietly, and it asks the browser to keep your data safe."
+        },
+        {
+          "type": "improved",
+          "text": "The Email button no longer passes along hidden extras from an email field, and calendar files for job deadlines are cleaned of odd characters."
+        }
+      ]
+    },
+    {
+      "version": "1.15.0",
+      "date": "2026-12-19",
+      "title": "Sync across your devices (optional)",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Sync across devices: under Settings, Sync across devices, create an account or sign in, and Trackbase keeps your clients, jobs, payments, expenses and business details the same on all your own devices. It is completely optional: if you never turn it on, nothing leaves your device and you are never asked to sign in."
+        },
+        {
+          "type": "new",
+          "text": "The first time you sync a device, if your cloud account already has data, you choose: merge both (recommended), use the cloud copy, or keep this device. A backup file of this device is downloaded first."
+        },
+        {
+          "type": "improved",
+          "text": "Syncing happens by itself a few seconds after a change, when you open Trackbase, and every couple of minutes while it is open. The top bar shows when you were last synced, and Sync now is there if you want it at once."
+        },
+        {
+          "type": "improved",
+          "text": "Appearance (themes, colours, card styles) stays on each device. You can sign out at any time, or remove your cloud data, and your data on the device stays."
+        }
+      ]
+    },
+    {
+      "version": "1.14.0",
+      "date": "2026-12-19",
+      "title": "Groundwork for syncing across devices",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "Trackbase now quietly gives every client, job, payment and expense a hidden unique ID and remembers when it was last changed and which ones were deleted. This prepares the app for syncing your data across your own devices later. Nothing syncs yet, nothing leaves your device, and nothing looks different."
+        }
+      ]
+    },
     {
       "version": "1.13.1",
       "date": "2026-12-10",

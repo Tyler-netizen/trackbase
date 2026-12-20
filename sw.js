@@ -1,11 +1,12 @@
-/* Trackbase service worker
+/* Trackbase service worker (v3)
    What it does:
    - On first visit it saves the app files, so the app opens even with no internet.
    - For the app page itself it asks the network first (so you always get your newest version
      when online) and falls back to the saved copy when offline or the network is slow.
    - Icons and the manifest are served from the saved copy for speed.
-   - version.json (the release notes the app checks for updates) is never saved: it always goes
-     straight to the network, so users hear about a new version as soon as you publish it.
+   - It only ever saves the files listed in FILES. Everything else (version.json update checks,
+     requests to the cloud, anything with a "?" in the address) is left to the browser, so the
+     saved storage cannot grow without limit and sign-in codes are never stored.
    To force everyone onto a fresh cache after you change files, bump the number in CACHE. */
 const CACHE = 'trackbase-v3';
 const FILES = [
@@ -19,9 +20,16 @@ const FILES = [
   './favicon-32.png',
   './favicon-48.png'
 ];
+/* the full addresses of those files, for exact matching */
+const KNOWN = new Set(FILES.map(f => new URL(f, self.location).pathname));
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
+  /* one missing icon must not stop the whole install, so each file is saved on its own */
+  event.waitUntil(
+    caches.open(CACHE)
+      .then(c => Promise.all(FILES.map(f => c.add(f).catch(() => {}))))
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', event => {
@@ -44,21 +52,20 @@ self.addEventListener('fetch', event => {
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== self.location.origin) return; /* leave everything else alone */
 
-  /* Release notes: never serve or save a copy, let the browser go to the network. */
-  if (url.pathname.endsWith('/version.json')) return;
-
   /* The app page: network first, saved copy as fallback. */
   if (req.mode === 'navigate') {
     event.respondWith(
       timeout(4000, fetch(req)).then(res => {
-        if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put('./index.html', copy)); }
+        /* keep a clean copy only: not when the address carries a sign-in code or other "?" parts */
+        if (res.ok && !url.search) { const copy = res.clone(); caches.open(CACHE).then(c => c.put('./index.html', copy)); }
         return res;
       }).catch(() => caches.match('./index.html').then(r => r || caches.match('./')))
     );
     return;
   }
 
-  /* Icons, manifest: saved copy first, otherwise fetch and save. Only our own files are kept. */
+  /* Icons, manifest: saved copy first, otherwise fetch and save. Only the files in FILES, never anything with a "?". */
+  if (url.search || !KNOWN.has(url.pathname)) return;
   event.respondWith(
     caches.match(req).then(hit => hit || fetch(req).then(res => {
       if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
