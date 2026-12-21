@@ -7,8 +7,9 @@
    - It only ever saves the files listed in FILES. Everything else (version.json update checks,
      requests to the cloud, anything with a "?" in the address) is left to the browser, so the
      saved storage cannot grow without limit and sign-in codes are never stored.
+   - It also shows phone alerts sent by the Trackbase server (see the push handler at the bottom).
    To force everyone onto a fresh cache after you change files, bump the number in CACHE. */
-const CACHE = 'trackbase-v3';
+const CACHE = 'trackbase-v4';
 const FILES = [
   './',
   './index.html',
@@ -71,5 +72,32 @@ self.addEventListener('fetch', event => {
       if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
       return res;
     }))
+  );
+});
+
+/* ---------- phone alerts (sent by the Trackbase server, shown even when the app is closed) ---------- */
+self.addEventListener('push', event => {
+  let d = {};
+  try { d = event.data ? event.data.json() : {}; }
+  catch (e) { d = { body: event.data ? event.data.text() : '' }; }
+  const title = String(d.title || 'Trackbase').slice(0, 80);
+  const opts = {
+    body: String(d.body || '').slice(0, 240),
+    icon: './icon-192.png',
+    tag: String(d.tag || 'trackbase').slice(0, 40),
+    data: { go: './' }
+  };
+  event.waitUntil(self.registration.showNotification(title, opts));
+});
+
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  /* always open our own app, never an address that came in the message */
+  const target = new URL('./', self.registration.scope).href;
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
+      for (const c of list) { if (c.url.startsWith(target) && 'focus' in c) return c.focus(); }
+      return self.clients.openWindow(target);
+    })
   );
 });
